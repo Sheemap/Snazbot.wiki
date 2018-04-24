@@ -16,3 +16,7 @@ Notice its an exponential function, which means the longer you wait to call, the
 ## Top Chungus rewards
 
 The Chungus will be awarded the Chungus role. You will be able to change your color, have the highest non-moderator hoisted role and potentially more things to come.
+
+### Restrictions
+
+Currently the only restriction is you cannot claim chungus points twice in a row. This prevents one person from locking down all chungus points by spamming. This may be revised in the future.
